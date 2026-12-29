@@ -8,9 +8,11 @@ The project aims to understand and implement software testing practices by testi
 
 Both manual and automated testing approaches will be used to verify application behaviour and identify potential defects.
 
+⸻
+
 2. Project Objectives
 
-* Understand the software testing life cycle.
+* Understand the Software Testing Life Cycle (STLC).
 * Perform manual testing of WhatsApp Web.
 * Create and execute test scenarios and test cases.
 * Identify, document, and track bugs.
@@ -18,6 +20,8 @@ Both manual and automated testing approaches will be used to verify application 
 * Use Pytest for automated test execution.
 * Understand Page Object Model (POM).
 * Maintain proper testing documentation.
+
+⸻
 
 3. Technology Stack
 
@@ -29,6 +33,8 @@ Jira	Test management and bug tracking
 Git	Version control
 GitHub	Project hosting and documentation
 Excel	Test case documentation
+
+⸻
 
 4. Project Scope
 
@@ -49,11 +55,13 @@ Out of Scope
 * Server-side testing.
 * Internal security and encryption testing.
 
+⸻
+
 5. Testing Approach
 
 The project will follow two major testing approaches.
 
-Manual Testing
+5.1 Manual Testing
 
 * Requirement Analysis
 * Test Scenario Creation
@@ -62,7 +70,7 @@ Manual Testing
 * Bug Identification
 * Bug Reporting
 
-Automation Testing
+5.2 Automation Testing
 
 * Selenium WebDriver Setup
 * Element Identification
@@ -73,6 +81,8 @@ Automation Testing
 * Assertions
 * Fixtures
 * Page Object Model
+
+⸻
 
 6. Project Workflow
 
@@ -88,12 +98,16 @@ Automation Testing
 10. Test Reporting
 11. Final Documentation
 
+⸻
+
 7. Expected Outcome
 
 By completing this project, the objective is to gain practical experience in manual and automation testing, understand the software testing process, and develop a structured Selenium-Pytest automation framework.
 
 The completed project will include testing documentation, test cases, bug reports, automation scripts, and execution results.
 
+⸻
+
 8. Project Status
 
-Currently in the initial setup and requirement analysis phase.
+Current Status: Initial Setup and Requirement Analysis Phase.
