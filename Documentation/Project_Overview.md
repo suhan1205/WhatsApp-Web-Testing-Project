@@ -25,14 +25,14 @@ Both manual and automated testing approaches will be used to verify application 
 
 3. Technology Stack
 
-Technology	Purpose
-Python	Programming language
-Selenium WebDriver	Browser automation
-Pytest	Automation test execution
-Jira	Test management and bug tracking
-Git	Version control
-GitHub	Project hosting and documentation
-Excel	Test case documentation
+Technology	              Purpose
+Python	                  Programming Language
+Selenium WebDriver	      Browser Automation
+Pytest	                  Automated Test Execution
+Jira	                    Test Management and Bug Tracking
+Git	                      Version Control
+GitHub	                  Project Hosting and Documentation
+Excel	                    Test Case Documentation
 
 ⸻
 
